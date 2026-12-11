@@ -1,0 +1,3 @@
+comparison,both_pass,a_only,b_only,both_fail,n,note
+D_vs_E,68,3,4,5,80,a_only = D pass E fail; b_only = E pass D fail
+C_vs_D,68,2,3,7,80,a_only = C pass D fail; b_only = D pass C fail

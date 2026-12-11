@@ -1,0 +1,2042 @@
+[
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "50db8675ccd05c021f6312e4aa7cecd44a2f9d25f1804b322deb7ecd4c5cea3d",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "162b2d170d52b5de30378d3951233f550f23bb658a0b882db524cce842deef33",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "0b35d551e4b83e0f1e273d3105235fde05492949de788f184a4aaaa32abb5a81",
+    "evidence_binding": {
+      "checkpoint_sha256": "bc065508fd3e509ecab38f6da0c3b6526140dc32c19de306de0fbe9d1612997c",
+      "action_suffix_sha256": "4116db9fccfd3daa60057da7abdf3aa7a7308a45a5580a8ab60c6e3f6ad5c950",
+      "certified_k": 40,
+      "certified_suffix_steps": 289,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it.bddl",
+        "bddl_sha256": "456d145f92be049f445fc77673dc583d9d17ea7afe92f6ffcb2fd1fa5565d420",
+        "nq": 24,
+        "nv": 22,
+        "nu": 9,
+        "nbody": 27,
+        "ngeom": 167,
+        "body_mass_sha256": "eeeaf3c32873359ddd9afa7c3fab958542881894e1925e3faee3b2ad88beff7c",
+        "geom_size_sha256": "eafe5bbd7b3bd6f6f569be489d6d1357813cbaa96388136a9c20fdf79c87d28e"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "demo": "demo_0",
+      "T_full": 329,
+      "k": 40,
+      "k_tag": "early_k40",
+      "suffix_steps": 289,
+      "checkpoint_sha256": "bc065508fd3e509ecab38f6da0c3b6526140dc32c19de306de0fbe9d1612997c",
+      "action_suffix_sha256": "4116db9fccfd3daa60057da7abdf3aa7a7308a45a5580a8ab60c6e3f6ad5c950",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "0966e93d1cc2703040262ddbda619f4ad6c11faaa9b43f21fc81ecfd1bae1cce",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "162b2d170d52b5de30378d3951233f550f23bb658a0b882db524cce842deef33",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "6642c6104f705ede7f61ff542971c314bb7a982b8c0be7b4dcafa2e692f52ddf",
+    "evidence_binding": {
+      "checkpoint_sha256": "1e1b8f04de236ee3dccd1f637a17f1b2ae5f5be34e6b9df9a0e0288b4aa9e47c",
+      "action_suffix_sha256": "8b034683f1d77617723466859ac4b565e9f26875cfba9f7e257055f5756ff953",
+      "certified_k": 180,
+      "certified_suffix_steps": 149,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it.bddl",
+        "bddl_sha256": "456d145f92be049f445fc77673dc583d9d17ea7afe92f6ffcb2fd1fa5565d420",
+        "nq": 24,
+        "nv": 22,
+        "nu": 9,
+        "nbody": 27,
+        "ngeom": 167,
+        "body_mass_sha256": "eeeaf3c32873359ddd9afa7c3fab958542881894e1925e3faee3b2ad88beff7c",
+        "geom_size_sha256": "eafe5bbd7b3bd6f6f569be489d6d1357813cbaa96388136a9c20fdf79c87d28e"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "demo": "demo_0",
+      "T_full": 329,
+      "k": 180,
+      "k_tag": "late_k",
+      "suffix_steps": 149,
+      "checkpoint_sha256": "1e1b8f04de236ee3dccd1f637a17f1b2ae5f5be34e6b9df9a0e0288b4aa9e47c",
+      "action_suffix_sha256": "8b034683f1d77617723466859ac4b565e9f26875cfba9f7e257055f5756ff953",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "ab2b79512ad569cfe0068020d4b135affa2f3e184e8ff4bcee5bd92f95c09c27",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "162b2d170d52b5de30378d3951233f550f23bb658a0b882db524cce842deef33",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "5b8f307dc281cbb7f8ed541913ea941531f4433bbbac7ad9a701ba8b0d40081a",
+    "evidence_binding": {
+      "checkpoint_sha256": "73612daa811c606c970ce72b02f0370fb7d56c570b450eeb2388e3b8c2847c8e",
+      "action_suffix_sha256": "d7d88c4173a535abafa372dc6c6ff160539ad0717bc0a044cc24affd88fc4794",
+      "certified_k": 40,
+      "certified_suffix_steps": 208,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it.bddl",
+        "bddl_sha256": "456d145f92be049f445fc77673dc583d9d17ea7afe92f6ffcb2fd1fa5565d420",
+        "nq": 24,
+        "nv": 22,
+        "nu": 9,
+        "nbody": 27,
+        "ngeom": 167,
+        "body_mass_sha256": "eeeaf3c32873359ddd9afa7c3fab958542881894e1925e3faee3b2ad88beff7c",
+        "geom_size_sha256": "eafe5bbd7b3bd6f6f569be489d6d1357813cbaa96388136a9c20fdf79c87d28e"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "demo": "demo_1",
+      "T_full": 248,
+      "k": 40,
+      "k_tag": "early_k40",
+      "suffix_steps": 208,
+      "checkpoint_sha256": "73612daa811c606c970ce72b02f0370fb7d56c570b450eeb2388e3b8c2847c8e",
+      "action_suffix_sha256": "d7d88c4173a535abafa372dc6c6ff160539ad0717bc0a044cc24affd88fc4794",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "1a7126ada948c7bc3aeb999288bcb4a45c5c735b78cc69f13cf7dc506b6b5b31",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "162b2d170d52b5de30378d3951233f550f23bb658a0b882db524cce842deef33",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "93ca24820fee79c1420b7aca47bd1e532bf3804d49ab60e171b574a4bc2e81f0",
+    "evidence_binding": {
+      "checkpoint_sha256": "4fe7afd1eb7b5c176bfe07b3c2761567995761b5aaae91d858da7a4e3b90b3b4",
+      "action_suffix_sha256": "d102fc57f1b0e40b6ec9359dadc308455a2a82d8a56443b04a5d60736c44501f",
+      "certified_k": 140,
+      "certified_suffix_steps": 108,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it.bddl",
+        "bddl_sha256": "456d145f92be049f445fc77673dc583d9d17ea7afe92f6ffcb2fd1fa5565d420",
+        "nq": 24,
+        "nv": 22,
+        "nu": 9,
+        "nbody": 27,
+        "ngeom": 167,
+        "body_mass_sha256": "eeeaf3c32873359ddd9afa7c3fab958542881894e1925e3faee3b2ad88beff7c",
+        "geom_size_sha256": "eafe5bbd7b3bd6f6f569be489d6d1357813cbaa96388136a9c20fdf79c87d28e"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it",
+      "demo": "demo_1",
+      "T_full": 248,
+      "k": 140,
+      "k_tag": "late_k",
+      "suffix_steps": 108,
+      "checkpoint_sha256": "4fe7afd1eb7b5c176bfe07b3c2761567995761b5aaae91d858da7a4e3b90b3b4",
+      "action_suffix_sha256": "d102fc57f1b0e40b6ec9359dadc308455a2a82d8a56443b04a5d60736c44501f",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "30f9face82d198e155009928190d1fdfbb82c7346eef2ab8143bfa7cb7b4df41",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "2bb2cee9dc306a9332d38969a15936b93939769767d25d8ed25d80119ba25f61",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "3f1cec003f83f1e6f0f5b4a7f63d1aaad8419b6169aacd331fc2fe1759f5867a",
+    "evidence_binding": {
+      "checkpoint_sha256": "fd92ef3e6d582011be203528288e7658658d8b6dde40c6ba7905357c6cc43fcb",
+      "action_suffix_sha256": "f8f702b3a197f2328c93151f3eee27a21fca2388630da1a8fdc0d86639350528",
+      "certified_k": 40,
+      "certified_suffix_steps": 417,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+        "bddl_sha256": "ae1299a707d3e810096ad648948c517de40474bcdacca93a15e17d191e34454a",
+        "nq": 24,
+        "nv": 22,
+        "nu": 9,
+        "nbody": 30,
+        "ngeom": 143,
+        "body_mass_sha256": "cf8e5f5f8d28be31b177fb0cfc3d5256df92f4637a933ac0c20e0b89baa062e6",
+        "geom_size_sha256": "2f2b9816cf82dfa0ec21a0c35ddb26cc7da81912d782ac4c53c0d47e40f9d925"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+      "demo": "demo_0",
+      "T_full": 457,
+      "k": 40,
+      "k_tag": "early_k40",
+      "suffix_steps": 417,
+      "checkpoint_sha256": "fd92ef3e6d582011be203528288e7658658d8b6dde40c6ba7905357c6cc43fcb",
+      "action_suffix_sha256": "f8f702b3a197f2328c93151f3eee27a21fca2388630da1a8fdc0d86639350528",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "1a98ccb5fcab09ce4b3d10684256d53777ea238d5deec196b9d2fabba030a60f",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "2bb2cee9dc306a9332d38969a15936b93939769767d25d8ed25d80119ba25f61",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "e4ee3a756c8929c130da36fe581a0810d02b3fcf5f3915e52c3bda25eb189fed",
+    "evidence_binding": {
+      "checkpoint_sha256": "478ceb416612f98009a9203d8e808ca065094a6f178988fa1e273b1fcb51690f",
+      "action_suffix_sha256": "d039c2a9bcb581a8bc8f696804d0786fd15bf88942fb83ea5e08e0ab69a93f00",
+      "certified_k": 260,
+      "certified_suffix_steps": 197,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+        "bddl_sha256": "ae1299a707d3e810096ad648948c517de40474bcdacca93a15e17d191e34454a",
+        "nq": 24,
+        "nv": 22,
+        "nu": 9,
+        "nbody": 30,
+        "ngeom": 143,
+        "body_mass_sha256": "cf8e5f5f8d28be31b177fb0cfc3d5256df92f4637a933ac0c20e0b89baa062e6",
+        "geom_size_sha256": "2f2b9816cf82dfa0ec21a0c35ddb26cc7da81912d782ac4c53c0d47e40f9d925"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+      "demo": "demo_0",
+      "T_full": 457,
+      "k": 260,
+      "k_tag": "late_k",
+      "suffix_steps": 197,
+      "checkpoint_sha256": "478ceb416612f98009a9203d8e808ca065094a6f178988fa1e273b1fcb51690f",
+      "action_suffix_sha256": "d039c2a9bcb581a8bc8f696804d0786fd15bf88942fb83ea5e08e0ab69a93f00",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "28f6fbd920440fc58bde674069094f7174bddf7dc7e924c8225f31a8021d6cad",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "2bb2cee9dc306a9332d38969a15936b93939769767d25d8ed25d80119ba25f61",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "f27ff335a1bebc192de9ae4addf12a317e28eb1d8457b9956936b3351af03252",
+    "evidence_binding": {
+      "checkpoint_sha256": "f083f2c72a397a7dcf33d28477bfda102a3f09e9cfcc8fccbd75f676b4828b8c",
+      "action_suffix_sha256": "3a67f80620c686bfe89768bfd3dc87e6a0d8ed25d838537fcb9251e0be1cf575",
+      "certified_k": 40,
+      "certified_suffix_steps": 399,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+        "bddl_sha256": "ae1299a707d3e810096ad648948c517de40474bcdacca93a15e17d191e34454a",
+        "nq": 24,
+        "nv": 22,
+        "nu": 9,
+        "nbody": 30,
+        "ngeom": 143,
+        "body_mass_sha256": "cf8e5f5f8d28be31b177fb0cfc3d5256df92f4637a933ac0c20e0b89baa062e6",
+        "geom_size_sha256": "2f2b9816cf82dfa0ec21a0c35ddb26cc7da81912d782ac4c53c0d47e40f9d925"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+      "demo": "demo_1",
+      "T_full": 439,
+      "k": 40,
+      "k_tag": "early_k40",
+      "suffix_steps": 399,
+      "checkpoint_sha256": "f083f2c72a397a7dcf33d28477bfda102a3f09e9cfcc8fccbd75f676b4828b8c",
+      "action_suffix_sha256": "3a67f80620c686bfe89768bfd3dc87e6a0d8ed25d838537fcb9251e0be1cf575",
+      "ref_outcome": 0,
+      "cand_outcome": 0,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "c768f327519f6fcfc06c98bbbf961ff37317f70706676f9efe0ed65793d06eeb",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "2bb2cee9dc306a9332d38969a15936b93939769767d25d8ed25d80119ba25f61",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "9290659e1388c6a6b548afc78ab1038917cabedfb1c9a2e5b2bd03e01de61e64",
+    "evidence_binding": {
+      "checkpoint_sha256": "a8054d23e8a901148b1909128857bcb59cba1209fd4e6330c8397715b224a171",
+      "action_suffix_sha256": "ca5e85736e486ec5413be68f0cf4fdc643840a1998d569f69bd3875ba88f1f94",
+      "certified_k": 260,
+      "certified_suffix_steps": 179,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove.bddl",
+        "bddl_sha256": "ae1299a707d3e810096ad648948c517de40474bcdacca93a15e17d191e34454a",
+        "nq": 24,
+        "nv": 22,
+        "nu": 9,
+        "nbody": 30,
+        "ngeom": 143,
+        "body_mass_sha256": "cf8e5f5f8d28be31b177fb0cfc3d5256df92f4637a933ac0c20e0b89baa062e6",
+        "geom_size_sha256": "2f2b9816cf82dfa0ec21a0c35ddb26cc7da81912d782ac4c53c0d47e40f9d925"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove",
+      "demo": "demo_1",
+      "T_full": 439,
+      "k": 260,
+      "k_tag": "late_k",
+      "suffix_steps": 179,
+      "checkpoint_sha256": "a8054d23e8a901148b1909128857bcb59cba1209fd4e6330c8397715b224a171",
+      "action_suffix_sha256": "ca5e85736e486ec5413be68f0cf4fdc643840a1998d569f69bd3875ba88f1f94",
+      "ref_outcome": 0,
+      "cand_outcome": 0,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "6771f7ab9a63d5037492bf441583c9139dec193a2212bc55933859386c6c5667",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "4187185503741481fff3bd70ffed97841704e27d9b088d779cce3f632e7d20f4",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "1fa2daca3d2b40704f8b1f67fccb5b98b14f9596f2cb37988e287be5f78ce3b5",
+    "evidence_binding": {
+      "checkpoint_sha256": "bb34470ab75d534c68123a9e4b7576022be61ba48972a6ed289043dd099b8904",
+      "action_suffix_sha256": "4d5b00a01dc5818ae63b9c5c630aebf0c35896bed466aafab8448f2e1b5b8b10",
+      "certified_k": 40,
+      "certified_suffix_steps": 235,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+        "bddl_sha256": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+        "nq": 44,
+        "nv": 39,
+        "nu": 9,
+        "nbody": 26,
+        "ngeom": 178,
+        "body_mass_sha256": "ab7617c3c9c27b99a75672eaa2054ac75650d64ec71752cf2af63dbf5bb27ae5",
+        "geom_size_sha256": "396d306de0a5fb87627383f68641badadd127abc5c940c8ccffcd0357b3a7d58"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+      "demo": "demo_0",
+      "T_full": 275,
+      "k": 40,
+      "k_tag": "early_k40",
+      "suffix_steps": 235,
+      "checkpoint_sha256": "bb34470ab75d534c68123a9e4b7576022be61ba48972a6ed289043dd099b8904",
+      "action_suffix_sha256": "4d5b00a01dc5818ae63b9c5c630aebf0c35896bed466aafab8448f2e1b5b8b10",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "8949da3f4f1fb0b3dbc6dd7cd79760e76838d63f2c9d60c33fccc8c72fb22fb5",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "4187185503741481fff3bd70ffed97841704e27d9b088d779cce3f632e7d20f4",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "34140c0d97afacbe60af30bfb6d4b586054643102e8bf96f2d80bf7836a2cca6",
+    "evidence_binding": {
+      "checkpoint_sha256": "5b76aec9d6db3888d0aad90bb6b5347e24921d9f65ec9c8e20b73eb345e29397",
+      "action_suffix_sha256": "ef0a87979a75eb6da97f934b61ffb8cf46785bcc81c830675abc4e73ad4e0153",
+      "certified_k": 160,
+      "certified_suffix_steps": 115,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+        "bddl_sha256": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+        "nq": 44,
+        "nv": 39,
+        "nu": 9,
+        "nbody": 26,
+        "ngeom": 178,
+        "body_mass_sha256": "ab7617c3c9c27b99a75672eaa2054ac75650d64ec71752cf2af63dbf5bb27ae5",
+        "geom_size_sha256": "396d306de0a5fb87627383f68641badadd127abc5c940c8ccffcd0357b3a7d58"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+      "demo": "demo_0",
+      "T_full": 275,
+      "k": 160,
+      "k_tag": "late_k",
+      "suffix_steps": 115,
+      "checkpoint_sha256": "5b76aec9d6db3888d0aad90bb6b5347e24921d9f65ec9c8e20b73eb345e29397",
+      "action_suffix_sha256": "ef0a87979a75eb6da97f934b61ffb8cf46785bcc81c830675abc4e73ad4e0153",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "1ad81d44bfc406bf094b4c555ec61d00a1b7aac4f8330aaddce1e9bcb8801951",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "4187185503741481fff3bd70ffed97841704e27d9b088d779cce3f632e7d20f4",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "8454c4d6f6dcb5308574c6a0f21cbc223acac420a96ccfe7ff4b99351067a915",
+    "evidence_binding": {
+      "checkpoint_sha256": "4e6926bd446be5ecf1d94f555ef3f4b99f9b36ef8d21ff3b6d933093c614acc4",
+      "action_suffix_sha256": "0f3e7f243dc35381ed03a23e7325f97f8b9ac2fb94e7d2ee1ba52ff0518735c5",
+      "certified_k": 40,
+      "certified_suffix_steps": 246,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+        "bddl_sha256": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+        "nq": 44,
+        "nv": 39,
+        "nu": 9,
+        "nbody": 26,
+        "ngeom": 178,
+        "body_mass_sha256": "ab7617c3c9c27b99a75672eaa2054ac75650d64ec71752cf2af63dbf5bb27ae5",
+        "geom_size_sha256": "396d306de0a5fb87627383f68641badadd127abc5c940c8ccffcd0357b3a7d58"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+      "demo": "demo_1",
+      "T_full": 286,
+      "k": 40,
+      "k_tag": "early_k40",
+      "suffix_steps": 246,
+      "checkpoint_sha256": "4e6926bd446be5ecf1d94f555ef3f4b99f9b36ef8d21ff3b6d933093c614acc4",
+      "action_suffix_sha256": "0f3e7f243dc35381ed03a23e7325f97f8b9ac2fb94e7d2ee1ba52ff0518735c5",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "52898cd0b8b7f0c612d8106b764242f19a7deaed0a5ff270eb338efcd6f76ea6",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "4187185503741481fff3bd70ffed97841704e27d9b088d779cce3f632e7d20f4",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "8192c863c76e7c025cb0712206001871bebc5e449330fbb9bca88c4300868a25",
+    "evidence_binding": {
+      "checkpoint_sha256": "4fdf633047f01094d50c7c5af72c85e883d03a47777e5a894167914483d01267",
+      "action_suffix_sha256": "370181c61344df2c2e60989fdded9c95185ac65a61a63d4659d4a73caaef9267",
+      "certified_k": 160,
+      "certified_suffix_steps": 126,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate.bddl",
+        "bddl_sha256": "0c6749b920bff1e1efe47ffb0e0b801a3e6959a650e710f376dd2b812c74e865",
+        "nq": 44,
+        "nv": 39,
+        "nu": 9,
+        "nbody": 26,
+        "ngeom": 178,
+        "body_mass_sha256": "ab7617c3c9c27b99a75672eaa2054ac75650d64ec71752cf2af63dbf5bb27ae5",
+        "geom_size_sha256": "396d306de0a5fb87627383f68641badadd127abc5c940c8ccffcd0357b3a7d58"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate",
+      "demo": "demo_1",
+      "T_full": 286,
+      "k": 160,
+      "k_tag": "late_k",
+      "suffix_steps": 126,
+      "checkpoint_sha256": "4fdf633047f01094d50c7c5af72c85e883d03a47777e5a894167914483d01267",
+      "action_suffix_sha256": "370181c61344df2c2e60989fdded9c95185ac65a61a63d4659d4a73caaef9267",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "0dd68bb4f8bc100855ce6a3f30b14f1de0dc3de2c06a771c3ade169eb2caa77b",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "593c138b02d33aa7119c2c13a8021cf8becab0df1113a2aa9c232cf8177f9fa9",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "910e610b9486eaefc099bb72487d50f0553f0d10f9a46332dd1675f269c3d9c1",
+    "evidence_binding": {
+      "checkpoint_sha256": "01680e0b75fd913bb796008f95e50656af525d0adfabecbef581494029f8eebd",
+      "action_suffix_sha256": "a57e28679247cbdbdd9150bd14fe81566ef671f929d37626d19b172a107a1c2a",
+      "certified_k": 40,
+      "certified_suffix_steps": 58,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+        "bddl_sha256": "9b59eb1287802868ad9bc78d58e6d36d4ba31134e679cfdbdf4b0feb660c959b",
+        "nq": 48,
+        "nv": 43,
+        "nu": 9,
+        "nbody": 38,
+        "ngeom": 270,
+        "body_mass_sha256": "56a9bb3f3b1fb7573633c784f38cf883b32db2ad04029f72dbed3c429a6bf32f",
+        "geom_size_sha256": "d4c70970369f37b4c01a1a5580f29045d05ee5e551be57810e9d08bd5f154928"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "demo": "demo_0",
+      "T_full": 98,
+      "k": 40,
+      "k_tag": "early_k40",
+      "suffix_steps": 58,
+      "checkpoint_sha256": "01680e0b75fd913bb796008f95e50656af525d0adfabecbef581494029f8eebd",
+      "action_suffix_sha256": "a57e28679247cbdbdd9150bd14fe81566ef671f929d37626d19b172a107a1c2a",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "5b8765e67296fe8c21199a51fbaebf16cacea3bbd36411251309a0489ddbf1e6",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "593c138b02d33aa7119c2c13a8021cf8becab0df1113a2aa9c232cf8177f9fa9",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "112d177bae859cd15cc2e49f094fbd69ef451fe84215e8b3bac1ac4576486580",
+    "evidence_binding": {
+      "checkpoint_sha256": "1c8f584c26192357cee4b7e5acf5fc5982f53dd0bab452effa5396124ef676f3",
+      "action_suffix_sha256": "c36d3bbcba65f344e27ca6943e273befaebd2ca5343014e64a44917fbaec641b",
+      "certified_k": 60,
+      "certified_suffix_steps": 38,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+        "bddl_sha256": "9b59eb1287802868ad9bc78d58e6d36d4ba31134e679cfdbdf4b0feb660c959b",
+        "nq": 48,
+        "nv": 43,
+        "nu": 9,
+        "nbody": 38,
+        "ngeom": 270,
+        "body_mass_sha256": "56a9bb3f3b1fb7573633c784f38cf883b32db2ad04029f72dbed3c429a6bf32f",
+        "geom_size_sha256": "d4c70970369f37b4c01a1a5580f29045d05ee5e551be57810e9d08bd5f154928"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "demo": "demo_0",
+      "T_full": 98,
+      "k": 60,
+      "k_tag": "late_k",
+      "suffix_steps": 38,
+      "checkpoint_sha256": "1c8f584c26192357cee4b7e5acf5fc5982f53dd0bab452effa5396124ef676f3",
+      "action_suffix_sha256": "c36d3bbcba65f344e27ca6943e273befaebd2ca5343014e64a44917fbaec641b",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "62a1d06cff873e32de53db93caa3cb5ef0d75d85a0981301e8b95d7a001abd47",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "593c138b02d33aa7119c2c13a8021cf8becab0df1113a2aa9c232cf8177f9fa9",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "0b24e1d189d1b75297dd790aa730e92239d3ad28a2bc88023f5e7c2f51335480",
+    "evidence_binding": {
+      "checkpoint_sha256": "38a0553922dc8e4404980c1e501696c67f4bd541ed3be695258112e0180fa58b",
+      "action_suffix_sha256": "ed55df07f048b97585ca7d10731786291876b4081af5819dee7dd47a98823a3e",
+      "certified_k": 40,
+      "certified_suffix_steps": 44,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+        "bddl_sha256": "9b59eb1287802868ad9bc78d58e6d36d4ba31134e679cfdbdf4b0feb660c959b",
+        "nq": 48,
+        "nv": 43,
+        "nu": 9,
+        "nbody": 38,
+        "ngeom": 270,
+        "body_mass_sha256": "56a9bb3f3b1fb7573633c784f38cf883b32db2ad04029f72dbed3c429a6bf32f",
+        "geom_size_sha256": "d4c70970369f37b4c01a1a5580f29045d05ee5e551be57810e9d08bd5f154928"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "demo": "demo_1",
+      "T_full": 84,
+      "k": 40,
+      "k_tag": "early_k40",
+      "suffix_steps": 44,
+      "checkpoint_sha256": "38a0553922dc8e4404980c1e501696c67f4bd541ed3be695258112e0180fa58b",
+      "action_suffix_sha256": "ed55df07f048b97585ca7d10731786291876b4081af5819dee7dd47a98823a3e",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "96e419a0fa65054de72945fdd0fbb5ff84bf7c1bd841766d76b635b298d06434",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "593c138b02d33aa7119c2c13a8021cf8becab0df1113a2aa9c232cf8177f9fa9",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "f4470643f0aee45d797ea928da092439b77e81caf7bc51ffdc9a33e0032b595e",
+    "evidence_binding": {
+      "checkpoint_sha256": "62d37709880e46d702099ed2c0dd2e8ffba9d82786b9b904a48ebcf10f29d266",
+      "action_suffix_sha256": "10299e4e995de1846a34a0567e005366b9a2101ad8760b461a05df0710aa479a",
+      "certified_k": 60,
+      "certified_suffix_steps": 24,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate.bddl",
+        "bddl_sha256": "9b59eb1287802868ad9bc78d58e6d36d4ba31134e679cfdbdf4b0feb660c959b",
+        "nq": 48,
+        "nv": 43,
+        "nu": 9,
+        "nbody": 38,
+        "ngeom": 270,
+        "body_mass_sha256": "56a9bb3f3b1fb7573633c784f38cf883b32db2ad04029f72dbed3c429a6bf32f",
+        "geom_size_sha256": "d4c70970369f37b4c01a1a5580f29045d05ee5e551be57810e9d08bd5f154928"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "demo": "demo_1",
+      "T_full": 84,
+      "k": 60,
+      "k_tag": "late_k",
+      "suffix_steps": 24,
+      "checkpoint_sha256": "62d37709880e46d702099ed2c0dd2e8ffba9d82786b9b904a48ebcf10f29d266",
+      "action_suffix_sha256": "10299e4e995de1846a34a0567e005366b9a2101ad8760b461a05df0710aa479a",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "7b012f72da3bc06fd8b9d10e276b8bf26dad13f7fc8695a3916aeec2acb19319",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "77c069080d7df7c6bcee6efcabeed0559f0f0e6d4545899dbfb4e6a72821e346",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "84fc257b9f1f3270a1166eb42437cb3d8c7ffdf2cf99e212f789134bc80e56c7",
+    "evidence_binding": {
+      "checkpoint_sha256": "6c99bf06ae04c0c4cd5cb0b16f25910914561ffdc11441c82d51d3d96c662073",
+      "action_suffix_sha256": "3ae7f01dde4b91037a18b25609b0e4f913c857a1e7284d208b1019ccb5483d05",
+      "certified_k": 40,
+      "certified_suffix_steps": 115,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "push_the_plate_to_the_front_of_the_stove.bddl",
+        "bddl_sha256": "26f22f8ad39a4b2b344b049115c45661a877fa0b4821fb78246725e7e87d8c0b",
+        "nq": 41,
+        "nv": 37,
+        "nu": 9,
+        "nbody": 38,
+        "ngeom": 239,
+        "body_mass_sha256": "ddb768a24bd2ccbe23942766feec3125bea1923b63e499f3b33523a4cb53f77d",
+        "geom_size_sha256": "82fb88cf58b718e17e959400ea544f833b563ea02d0fbb0e19a08c633405a15e"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "push_the_plate_to_the_front_of_the_stove",
+      "demo": "demo_0",
+      "T_full": 155,
+      "k": 40,
+      "k_tag": "early_k40",
+      "suffix_steps": 115,
+      "checkpoint_sha256": "6c99bf06ae04c0c4cd5cb0b16f25910914561ffdc11441c82d51d3d96c662073",
+      "action_suffix_sha256": "3ae7f01dde4b91037a18b25609b0e4f913c857a1e7284d208b1019ccb5483d05",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "8b1987717027e16aee2216a90fcbaf04d0ef3c3024efb719a336b97c614146a3",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "77c069080d7df7c6bcee6efcabeed0559f0f0e6d4545899dbfb4e6a72821e346",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "a4980a8bfc1771565c5cfb4b38f5a3513d2bd1abad3b59f47f51c835940b3f1c",
+    "evidence_binding": {
+      "checkpoint_sha256": "83fdacafb0e21a85f2aa91cabcaaf94d40966561bd84e5376be5d116186a8127",
+      "action_suffix_sha256": "f27a0282d346bbbd5e2160e439f6d1d539cc2fdff46bbf9eb6f5c80a93187659",
+      "certified_k": 80,
+      "certified_suffix_steps": 75,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "push_the_plate_to_the_front_of_the_stove.bddl",
+        "bddl_sha256": "26f22f8ad39a4b2b344b049115c45661a877fa0b4821fb78246725e7e87d8c0b",
+        "nq": 41,
+        "nv": 37,
+        "nu": 9,
+        "nbody": 38,
+        "ngeom": 239,
+        "body_mass_sha256": "ddb768a24bd2ccbe23942766feec3125bea1923b63e499f3b33523a4cb53f77d",
+        "geom_size_sha256": "82fb88cf58b718e17e959400ea544f833b563ea02d0fbb0e19a08c633405a15e"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "push_the_plate_to_the_front_of_the_stove",
+      "demo": "demo_0",
+      "T_full": 155,
+      "k": 80,
+      "k_tag": "late_k",
+      "suffix_steps": 75,
+      "checkpoint_sha256": "83fdacafb0e21a85f2aa91cabcaaf94d40966561bd84e5376be5d116186a8127",
+      "action_suffix_sha256": "f27a0282d346bbbd5e2160e439f6d1d539cc2fdff46bbf9eb6f5c80a93187659",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "5cb92d92962498de3d5f9f770301654c21676e0c113fc2cd8f151cd6b13b11ba",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "77c069080d7df7c6bcee6efcabeed0559f0f0e6d4545899dbfb4e6a72821e346",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "7aa2943f5cc5170950f219c117fde54740ee24c4bee34d978ca17eb134dc2ac7",
+    "evidence_binding": {
+      "checkpoint_sha256": "420b79d4b3895fa3a66b5f6710c8009ad2adc6abc67515392736af93b1e60de8",
+      "action_suffix_sha256": "cd2ae89565165529767f7f2dfd897f501247ab6d28b697599b7e80dc74620f8f",
+      "certified_k": 40,
+      "certified_suffix_steps": 88,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "push_the_plate_to_the_front_of_the_stove.bddl",
+        "bddl_sha256": "26f22f8ad39a4b2b344b049115c45661a877fa0b4821fb78246725e7e87d8c0b",
+        "nq": 41,
+        "nv": 37,
+        "nu": 9,
+        "nbody": 38,
+        "ngeom": 239,
+        "body_mass_sha256": "ddb768a24bd2ccbe23942766feec3125bea1923b63e499f3b33523a4cb53f77d",
+        "geom_size_sha256": "82fb88cf58b718e17e959400ea544f833b563ea02d0fbb0e19a08c633405a15e"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "push_the_plate_to_the_front_of_the_stove",
+      "demo": "demo_1",
+      "T_full": 128,
+      "k": 40,
+      "k_tag": "early_k40",
+      "suffix_steps": 88,
+      "checkpoint_sha256": "420b79d4b3895fa3a66b5f6710c8009ad2adc6abc67515392736af93b1e60de8",
+      "action_suffix_sha256": "cd2ae89565165529767f7f2dfd897f501247ab6d28b697599b7e80dc74620f8f",
+      "ref_outcome": 0,
+      "cand_outcome": 0,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "e961738c256928bbef0f7f5376d0faa4e21374af23b7e9d922b85c773ee966ac",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "77c069080d7df7c6bcee6efcabeed0559f0f0e6d4545899dbfb4e6a72821e346",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "e4da193e56643e66fcd317c7bed6ac2dac13ce6db2ec44a6ea344462e8e9ca1f",
+    "evidence_binding": {
+      "checkpoint_sha256": "60a82fe7c83af10c58e4d63dd6ede3ff4efd071458cf71f0b436c15f733b67f3",
+      "action_suffix_sha256": "024d0e85bbdcec68de052f76a8a690fbfcd810324effe5518e4ab7119de7773f",
+      "certified_k": 60,
+      "certified_suffix_steps": 68,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "push_the_plate_to_the_front_of_the_stove.bddl",
+        "bddl_sha256": "26f22f8ad39a4b2b344b049115c45661a877fa0b4821fb78246725e7e87d8c0b",
+        "nq": 41,
+        "nv": 37,
+        "nu": 9,
+        "nbody": 38,
+        "ngeom": 239,
+        "body_mass_sha256": "ddb768a24bd2ccbe23942766feec3125bea1923b63e499f3b33523a4cb53f77d",
+        "geom_size_sha256": "82fb88cf58b718e17e959400ea544f833b563ea02d0fbb0e19a08c633405a15e"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "push_the_plate_to_the_front_of_the_stove",
+      "demo": "demo_1",
+      "T_full": 128,
+      "k": 60,
+      "k_tag": "late_k",
+      "suffix_steps": 68,
+      "checkpoint_sha256": "60a82fe7c83af10c58e4d63dd6ede3ff4efd071458cf71f0b436c15f733b67f3",
+      "action_suffix_sha256": "024d0e85bbdcec68de052f76a8a690fbfcd810324effe5518e4ab7119de7773f",
+      "ref_outcome": 0,
+      "cand_outcome": 0,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "2baf0c09ca51c0cd2e7ba3a34c38445ac428cb86e7b20316c15b10ca223bbc3b",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "268b644582c0959d44775c127541e3e61dea37d939379869eb55541962ab24e5",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "ecc15667b95688c814aa99d1123cbb5b148a602ca74155a4e746655f259ac643",
+    "evidence_binding": {
+      "checkpoint_sha256": "5a5c40fcc3f8ff46a3e2cb25e7ff39e05ec6e8ee6b2751c537f4b294af1f2cb1",
+      "action_suffix_sha256": "5621cc82fa0d4453bd855997ce30b3f31537ad6dfc296b27f789f1f1324aa844",
+      "certified_k": 40,
+      "certified_suffix_steps": 40,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "turn_on_the_stove.bddl",
+        "bddl_sha256": "cbd2a0514d53226c5d09e17af40b22935d4cb6ff8fdaff0d55f555de1adecc13",
+        "nq": 41,
+        "nv": 37,
+        "nu": 9,
+        "nbody": 38,
+        "ngeom": 239,
+        "body_mass_sha256": "ddb768a24bd2ccbe23942766feec3125bea1923b63e499f3b33523a4cb53f77d",
+        "geom_size_sha256": "82fb88cf58b718e17e959400ea544f833b563ea02d0fbb0e19a08c633405a15e"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "turn_on_the_stove",
+      "demo": "demo_0",
+      "T_full": 80,
+      "k": 40,
+      "k_tag": "early_k40",
+      "suffix_steps": 40,
+      "checkpoint_sha256": "5a5c40fcc3f8ff46a3e2cb25e7ff39e05ec6e8ee6b2751c537f4b294af1f2cb1",
+      "action_suffix_sha256": "5621cc82fa0d4453bd855997ce30b3f31537ad6dfc296b27f789f1f1324aa844",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "ecd8fa7f68f870985c9db79ab9d382e95f86c36fe85b5da974695f5344454c38",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "268b644582c0959d44775c127541e3e61dea37d939379869eb55541962ab24e5",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "ecf72abe3b65b7c65cd91165286a83c5edcd23008bb51cfbcf74a7f22faf2ca7",
+    "evidence_binding": {
+      "checkpoint_sha256": "24ee8aff7ae84da89b66fa6e62e5681dfdfd4da1a6a60e82afc21c27acbb8ea3",
+      "action_suffix_sha256": "018d6e4574b60a81de788e8880540383c77f6039d610bf64748c2bc47c5c1f76",
+      "certified_k": 60,
+      "certified_suffix_steps": 20,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "turn_on_the_stove.bddl",
+        "bddl_sha256": "cbd2a0514d53226c5d09e17af40b22935d4cb6ff8fdaff0d55f555de1adecc13",
+        "nq": 41,
+        "nv": 37,
+        "nu": 9,
+        "nbody": 38,
+        "ngeom": 239,
+        "body_mass_sha256": "ddb768a24bd2ccbe23942766feec3125bea1923b63e499f3b33523a4cb53f77d",
+        "geom_size_sha256": "82fb88cf58b718e17e959400ea544f833b563ea02d0fbb0e19a08c633405a15e"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "turn_on_the_stove",
+      "demo": "demo_0",
+      "T_full": 80,
+      "k": 60,
+      "k_tag": "late_k",
+      "suffix_steps": 20,
+      "checkpoint_sha256": "24ee8aff7ae84da89b66fa6e62e5681dfdfd4da1a6a60e82afc21c27acbb8ea3",
+      "action_suffix_sha256": "018d6e4574b60a81de788e8880540383c77f6039d610bf64748c2bc47c5c1f76",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "3125978f5ac9c243ec8b2f80527c1ac31871028ceb836de839f3b30e68a5fadc",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "268b644582c0959d44775c127541e3e61dea37d939379869eb55541962ab24e5",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "13080def33795df75435abd5103ff0a3229f0c35caeb4f5086001b56475c37c9",
+    "evidence_binding": {
+      "checkpoint_sha256": "633ec1f7f18996bf157e904aa061c88ff4626fb273c40cb377b21c3de9374478",
+      "action_suffix_sha256": "1d32105205752102c52e5ed665857fb8766d688ff92cbfedd03b55c152cf75f7",
+      "certified_k": 40,
+      "certified_suffix_steps": 56,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "turn_on_the_stove.bddl",
+        "bddl_sha256": "cbd2a0514d53226c5d09e17af40b22935d4cb6ff8fdaff0d55f555de1adecc13",
+        "nq": 41,
+        "nv": 37,
+        "nu": 9,
+        "nbody": 38,
+        "ngeom": 239,
+        "body_mass_sha256": "ddb768a24bd2ccbe23942766feec3125bea1923b63e499f3b33523a4cb53f77d",
+        "geom_size_sha256": "82fb88cf58b718e17e959400ea544f833b563ea02d0fbb0e19a08c633405a15e"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "turn_on_the_stove",
+      "demo": "demo_1",
+      "T_full": 96,
+      "k": 40,
+      "k_tag": "early_k40",
+      "suffix_steps": 56,
+      "checkpoint_sha256": "633ec1f7f18996bf157e904aa061c88ff4626fb273c40cb377b21c3de9374478",
+      "action_suffix_sha256": "1d32105205752102c52e5ed665857fb8766d688ff92cbfedd03b55c152cf75f7",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  },
+  {
+    "schema_version": "tsmv_cert_v2",
+    "certificate_id": "90fa03f69280da5ea2690b382e38fb142fcc57b9e7b62d8c1e1d97b525333cb4",
+    "component_hashes": {
+      "E": "5f5244bac96785b081457a80b6a310b66baa6dfe0cf1ffff4b0adc6b9455c781",
+      "M": "268b644582c0959d44775c127541e3e61dea37d939379869eb55541962ab24e5",
+      "S": "3fa569e5548066afdbec75a61c84aaed1e9808a645ff346e624920588d1f98e8",
+      "K": "69465d366a766da06bb43e4875cc05342a014b022f65f5e93ba45ce1e7082cde",
+      "R": "5439cbd042999b987380c11e10c45646b895340643378615ef35976a6370a1e8"
+    },
+    "evidence_binding_hash": "8bda0e7b0b14b514ac3e2fc2349bc4780d5411dbb0f8e0f961f15cbb7b36c8e6",
+    "evidence_binding": {
+      "checkpoint_sha256": "2c427afc978d37d564b5f8e53d57ccbc35982201dd138dbe45d7c237d3b61ade",
+      "action_suffix_sha256": "d90ae143b0374523513416a1a72e39310e54611ae4c0f9a6421f8a0fd08701ce",
+      "certified_k": 60,
+      "certified_suffix_steps": 36,
+      "verdict": "CERTIFIED"
+    },
+    "components": {
+      "E": {
+        "engine": "mujoco",
+        "mujoco_version": "3.2.3",
+        "robosuite_version": "1.4.0",
+        "python_version": "3.11.18",
+        "numpy_version": "1.26.4",
+        "machine": "x86_64",
+        "blas_threads_pinned": 1
+      },
+      "M": {
+        "bddl_name": "turn_on_the_stove.bddl",
+        "bddl_sha256": "cbd2a0514d53226c5d09e17af40b22935d4cb6ff8fdaff0d55f555de1adecc13",
+        "nq": 41,
+        "nv": 37,
+        "nu": 9,
+        "nbody": 38,
+        "ngeom": 239,
+        "body_mass_sha256": "ddb768a24bd2ccbe23942766feec3125bea1923b63e499f3b33523a4cb53f77d",
+        "geom_size_sha256": "82fb88cf58b718e17e959400ea544f833b563ea02d0fbb0e19a08c633405a15e"
+      },
+      "S": {
+        "timestep": 0.002,
+        "integrator": 0,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "cone": 1,
+        "jacobian": 2,
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "control_freq": 20.0
+      },
+      "K": {
+        "controller_class": "robosuite.controllers.osc.OperationalSpaceController",
+        "control_dim": 6,
+        "capture_ctrl_sha256": "a3513da3ed720c084ae8fbe6a4386687a24b8f6337af031beb0d71287f9c1617",
+        "restore_ctrl_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b"
+      },
+      "R": {
+        "restore_level": "L4_integration_plus_ctrl",
+        "mjSTATE_FULLPHYSICS_mask": 4111,
+        "mjSTATE_INTEGRATION_mask": 8191,
+        "restore_fn_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78"
+      }
+    },
+    "evidence": {
+      "split": "holdout_full_episode",
+      "task": "turn_on_the_stove",
+      "demo": "demo_1",
+      "T_full": 96,
+      "k": 60,
+      "k_tag": "late_k",
+      "suffix_steps": 36,
+      "checkpoint_sha256": "2c427afc978d37d564b5f8e53d57ccbc35982201dd138dbe45d7c237d3b61ade",
+      "action_suffix_sha256": "d90ae143b0374523513416a1a72e39310e54611ae4c0f9a6421f8a0fd08701ce",
+      "ref_outcome": 1,
+      "cand_outcome": 1,
+      "state_equality_pass": true,
+      "continuation_equivalence_pass": true,
+      "outcome_equivalence_pass": true
+    },
+    "verdict": "CERTIFIED"
+  }
+]

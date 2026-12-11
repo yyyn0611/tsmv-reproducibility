@@ -1,0 +1,51 @@
+{
+  "elapsed_s": 3.66,
+  "issuer_id": "tsmv-audit-authority-v3",
+  "n_signed_certs": 24,
+  "unique_cert_ids": 24,
+  "exhaustive_replay_blocked": "552/552",
+  "tests": [
+    {
+      "test": "1_live_snapshot_and_live_env_e2e_valid",
+      "expected": "ALLOW_PLAN_C",
+      "actual": "ALLOW_PLAN_C",
+      "reason": "CERTIFIED_AUTHENTICATED_MATCH"
+    },
+    {
+      "test": "2_self_forged_cert_attack_N2",
+      "expected": "FAIL_CLOSED_TO_PLAN_D",
+      "actual": "FAIL_CLOSED_TO_PLAN_D",
+      "reason": "INVALID_ISSUER_SIGNATURE"
+    },
+    {
+      "test": "3_verdict_tampering_N10",
+      "expected": "FAIL_CLOSED_TO_PLAN_D",
+      "actual": "FAIL_CLOSED_TO_PLAN_D",
+      "reason": "VERDICT_BINDING_MISMATCH"
+    },
+    {
+      "test": "4_out_of_scope_clean_reason_N11",
+      "expected": "FAIL_CLOSED_TO_PLAN_D",
+      "actual": "FAIL_CLOSED_TO_PLAN_D",
+      "reason": "OUT_OF_CERTIFIED_SCOPE:k=80>40"
+    },
+    {
+      "test": "5_physx_rejected_cert",
+      "expected": "FAIL_CLOSED_TO_PLAN_D",
+      "actual": "FAIL_CLOSED_TO_PLAN_D",
+      "reason": "CERT_VERDICT_REJECTED"
+    },
+    {
+      "test": "6_live_env_real_dt_mutation",
+      "expected": "FAIL_CLOSED_TO_PLAN_D",
+      "actual": "FAIL_CLOSED_TO_PLAN_D",
+      "reason": "HASH_MISMATCH:S"
+    },
+    {
+      "test": "7_exhaustive_552_pair_replay_probe_N1",
+      "expected": "552/552 FAIL_CLOSED",
+      "actual": "552/552 FAIL_CLOSED",
+      "reason": "ALL_CROSS_DEMO_AND_CROSS_K_REPLAYS_BLOCKED"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "frozen_ctrl_restore_sha256": "2e03e642c74be0fdd4fa9b6c446a482f46fee625344160c48ceb3377d2f7ad7b",
+  "frozen_restore_code_sha256": "93b02276022d534ff21dc750afe1a6ec0e9710d737a4d0eb8950fe21f05aba78",
+  "negative_control_level": "L1_naive_qpos_qvel",
+  "protocol": "Pre-registered Holdout Certification (zero post-hoc tuning)",
+  "target_level": "L4_integration_plus_ctrl",
+  "tasks": [
+    {
+      "checkpoint_k": 40,
+      "demos": [
+        "demo_0",
+        "demo_1"
+      ],
+      "hdf5_sha256": "1cef1974f76176214dfd1d983a1961507c2b23d54be9dbf9abb2f243f3efacef",
+      "suffix_steps": 40,
+      "task_file": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_demo.hdf5"
+    },
+    {
+      "checkpoint_k": 40,
+      "demos": [
+        "demo_0",
+        "demo_1"
+      ],
+      "hdf5_sha256": "e329bb21a8ded3457854faf6a23513c90cb4b34f0e40f3f4e9e70451fc9ba504",
+      "suffix_steps": 40,
+      "task_file": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_demo.hdf5"
+    },
+    {
+      "checkpoint_k": 40,
+      "demos": [
+        "demo_0",
+        "demo_1"
+      ],
+      "hdf5_sha256": "a2a75bc6c301a914d0998ccac9dcf1d70d0f501897fbb6baf86aa61315b57b31",
+      "suffix_steps": 40,
+      "task_file": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_demo.hdf5"
+    },
+    {
+      "checkpoint_k": 40,
+      "demos": [
+        "demo_0",
+        "demo_1"
+      ],
+      "hdf5_sha256": "ff6f26121653c77280eb40a38773a74141c11a8509f3466058cb56dd2cc60ead",
+      "suffix_steps": 40,
+      "task_file": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_demo.hdf5"
+    },
+    {
+      "checkpoint_k": 40,
+      "demos": [
+        "demo_0",
+        "demo_1"
+      ],
+      "hdf5_sha256": "36b4e1bced49d2f4ff6b2fce6b1596a63978e14199e2513cd0df71e127bf47a6",
+      "suffix_steps": 40,
+      "task_file": "push_the_plate_to_the_front_of_the_stove_demo.hdf5"
+    },
+    {
+      "checkpoint_k": 40,
+      "demos": [
+        "demo_0",
+        "demo_1"
+      ],
+      "hdf5_sha256": "387fc10747696b80dea6ed8d7f2beaa162bf92ae11750b241073cbd33aac73d5",
+      "suffix_steps": 40,
+      "task_file": "turn_on_the_stove_demo.hdf5"
+    }
+  ]
+}

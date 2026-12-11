@@ -1,0 +1,265 @@
+sample_id,panel,plan,cert,claimed,status,detail,vs_full_replay
+p1_000_codec_upgrade_PickCube-v1__demo_312,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_001_codec_upgrade_PickCube-v1__demo_645,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_002_codec_upgrade_PickCube-v1__demo_368,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_003_codec_upgrade_PickCube-v1__demo_410,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_004_codec_upgrade_PickCube-v1__demo_8,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_005_codec_upgrade_PickCube-v1__demo_238,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_006_codec_upgrade_PickCube-v1__demo_56,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_007_codec_upgrade_PickCube-v1__demo_476,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_008_codec_upgrade_PushCube-v1__demo_661,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_009_codec_upgrade_PushCube-v1__demo_795,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_010_codec_upgrade_PushCube-v1__demo_761,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_011_codec_upgrade_PushCube-v1__demo_740,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_012_codec_upgrade_PushCube-v1__demo_586,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_013_codec_upgrade_PushCube-v1__demo_106,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_014_codec_upgrade_PushCube-v1__demo_951,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_015_codec_upgrade_PushCube-v1__demo_963,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_016_codec_upgrade_StackCube-v1__demo_337,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_017_codec_upgrade_StackCube-v1__demo_138,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_018_codec_upgrade_StackCube-v1__demo_656,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_019_codec_upgrade_StackCube-v1__demo_536,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_020_codec_upgrade_StackCube-v1__demo_250,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_021_codec_upgrade_StackCube-v1__demo_64,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_022_codec_upgrade_StackCube-v1__demo_385,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_023_codec_upgrade_StackCube-v1__demo_693,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_024_index_reorder_PickCube-v1__demo_312,P1,C,causal_cone,1,PASS,cone replay: 69 suffix steps,truth_agrees
+p1_025_index_reorder_PickCube-v1__demo_645,P1,C,causal_cone,0,PASS,cone replay: 49 suffix steps,truth_agrees
+p1_026_index_reorder_PickCube-v1__demo_368,P1,C,causal_cone,1,PASS,cone replay: 63 suffix steps,truth_agrees
+p1_027_index_reorder_PickCube-v1__demo_410,P1,C,causal_cone,0,PASS,cone replay: 53 suffix steps,truth_agrees
+p1_028_index_reorder_PickCube-v1__demo_8,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_029_index_reorder_PickCube-v1__demo_238,P1,C,causal_cone,0,PASS,cone replay: 56 suffix steps,truth_agrees
+p1_030_index_reorder_PickCube-v1__demo_56,P1,C,causal_cone,1,PASS,cone replay: 52 suffix steps,truth_agrees
+p1_031_index_reorder_PickCube-v1__demo_476,P1,C,causal_cone,1,PASS,cone replay: 75 suffix steps,truth_agrees
+p1_032_index_reorder_PushCube-v1__demo_661,P1,C,causal_cone,1,PASS,cone replay: 48 suffix steps,truth_agrees
+p1_033_index_reorder_PushCube-v1__demo_795,P1,C,causal_cone,1,PASS,cone replay: 44 suffix steps,truth_agrees
+p1_034_index_reorder_PushCube-v1__demo_761,P1,C,causal_cone,1,PASS,cone replay: 44 suffix steps,truth_agrees
+p1_035_index_reorder_PushCube-v1__demo_740,P1,C,causal_cone,1,PASS,cone replay: 55 suffix steps,truth_agrees
+p1_036_index_reorder_PushCube-v1__demo_586,P1,C,causal_cone,1,PASS,cone replay: 47 suffix steps,truth_agrees
+p1_037_index_reorder_PushCube-v1__demo_106,P1,C,causal_cone,0,PASS,cone replay: 42 suffix steps,truth_agrees
+p1_038_index_reorder_PushCube-v1__demo_951,P1,C,causal_cone,0,PASS,cone replay: 52 suffix steps,truth_agrees
+p1_039_index_reorder_PushCube-v1__demo_963,P1,C,causal_cone,1,PASS,cone replay: 50 suffix steps,truth_agrees
+p1_040_index_reorder_StackCube-v1__demo_337,P1,C,causal_cone,0,PASS,cone replay: 86 suffix steps,truth_agrees
+p1_041_index_reorder_StackCube-v1__demo_138,P1,C,causal_cone,1,PASS,cone replay: 85 suffix steps,truth_agrees
+p1_042_index_reorder_StackCube-v1__demo_656,P1,C,causal_cone,1,PASS,cone replay: 71 suffix steps,truth_agrees
+p1_043_index_reorder_StackCube-v1__demo_536,P1,C,causal_cone,0,PASS,cone replay: 68 suffix steps,truth_agrees
+p1_044_index_reorder_StackCube-v1__demo_250,P1,C,causal_cone,1,PASS,cone replay: 85 suffix steps,truth_agrees
+p1_045_index_reorder_StackCube-v1__demo_601,P1,C,causal_cone,0,PASS,cone replay: 77 suffix steps,truth_agrees
+p1_046_index_reorder_StackCube-v1__demo_953,P1,C,causal_cone,0,PASS,cone replay: 80 suffix steps,truth_agrees
+p1_047_index_reorder_StackCube-v1__demo_788,P1,C,causal_cone,0,PASS,cone replay: 78 suffix steps,truth_agrees
+p1_048_metadata_only_PickCube-v1__demo_312,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_049_metadata_only_PickCube-v1__demo_645,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_050_metadata_only_PickCube-v1__demo_368,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_051_metadata_only_PickCube-v1__demo_410,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_052_metadata_only_PickCube-v1__demo_8,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_053_metadata_only_PickCube-v1__demo_238,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_054_metadata_only_PickCube-v1__demo_56,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_055_metadata_only_PickCube-v1__demo_476,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_056_metadata_only_PushCube-v1__demo_661,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_057_metadata_only_PushCube-v1__demo_795,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_058_metadata_only_PushCube-v1__demo_761,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_059_metadata_only_PushCube-v1__demo_740,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_060_metadata_only_PushCube-v1__demo_586,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_061_metadata_only_PushCube-v1__demo_106,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_062_metadata_only_PushCube-v1__demo_951,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_063_metadata_only_PushCube-v1__demo_963,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_064_metadata_only_StackCube-v1__demo_337,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_065_metadata_only_StackCube-v1__demo_138,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_066_metadata_only_StackCube-v1__demo_656,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_067_metadata_only_StackCube-v1__demo_536,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_068_metadata_only_StackCube-v1__demo_250,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_069_metadata_only_StackCube-v1__demo_648,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_070_metadata_only_StackCube-v1__demo_382,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_071_metadata_only_StackCube-v1__demo_125,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_072_order_permutation_PickCube-v1__demo_312,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_073_order_permutation_PickCube-v1__demo_645,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_074_order_permutation_PickCube-v1__demo_368,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_075_order_permutation_PickCube-v1__demo_410,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_076_order_permutation_PickCube-v1__demo_8,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_077_order_permutation_PickCube-v1__demo_238,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_078_order_permutation_PickCube-v1__demo_56,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_079_order_permutation_PickCube-v1__demo_476,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_080_order_permutation_PushCube-v1__demo_661,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_081_order_permutation_PushCube-v1__demo_795,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_082_order_permutation_PushCube-v1__demo_761,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_083_order_permutation_PushCube-v1__demo_740,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_084_order_permutation_PushCube-v1__demo_586,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_085_order_permutation_PushCube-v1__demo_106,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_086_order_permutation_PushCube-v1__demo_951,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_087_order_permutation_PushCube-v1__demo_963,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_088_order_permutation_StackCube-v1__demo_337,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_089_order_permutation_StackCube-v1__demo_138,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_090_order_permutation_StackCube-v1__demo_656,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_091_order_permutation_StackCube-v1__demo_536,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_092_order_permutation_StackCube-v1__demo_250,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_093_order_permutation_StackCube-v1__demo_713,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_094_order_permutation_StackCube-v1__demo_701,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_095_order_permutation_StackCube-v1__demo_472,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_096_prefix_trim_PegInsertionSide-v1__demo_417,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_097_prefix_trim_PegInsertionSide-v1__demo_881,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_098_prefix_trim_PegInsertionSide-v1__demo_990,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_099_prefix_trim_PegInsertionSide-v1__demo_279,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_100_prefix_trim_PegInsertionSide-v1__demo_657,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_101_prefix_trim_PegInsertionSide-v1__demo_472,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_102_prefix_trim_PegInsertionSide-v1__demo_315,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_103_prefix_trim_PegInsertionSide-v1__demo_278,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_104_prefix_trim_PegInsertionSide-v1__demo_369,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_105_prefix_trim_PegInsertionSide-v1__demo_395,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_106_prefix_trim_PegInsertionSide-v1__demo_601,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_107_prefix_trim_PegInsertionSide-v1__demo_967,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_108_prefix_trim_PickCube-v1__demo_312,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_109_prefix_trim_PickCube-v1__demo_645,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_110_prefix_trim_PickCube-v1__demo_368,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_111_prefix_trim_PickCube-v1__demo_410,P1,C,causal_cone,1,PASS,cone replay: 52 suffix steps,truth_agrees
+p1_112_prefix_trim_PickCube-v1__demo_8,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_113_prefix_trim_PickCube-v1__demo_238,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_114_prefix_trim_PickCube-v1__demo_56,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_115_prefix_trim_PickCube-v1__demo_476,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_116_prefix_trim_PickCube-v1__demo_195,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_117_prefix_trim_PickCube-v1__demo_682,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_118_prefix_trim_PickCube-v1__demo_894,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_119_prefix_trim_PickCube-v1__demo_386,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_120_prefix_trim_PickCube-v1__demo_675,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_121_prefix_trim_PickCube-v1__demo_303,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_122_prefix_trim_PickCube-v1__demo_828,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_123_prefix_trim_PickCube-v1__demo_494,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_124_prefix_trim_PushCube-v1__demo_661,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_125_prefix_trim_PushCube-v1__demo_795,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_126_prefix_trim_PushCube-v1__demo_761,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_127_prefix_trim_PushCube-v1__demo_740,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_128_prefix_trim_PushCube-v1__demo_586,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_129_prefix_trim_PushCube-v1__demo_106,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_130_prefix_trim_PushCube-v1__demo_951,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_131_prefix_trim_PushCube-v1__demo_963,P1,C,causal_cone,1,PASS,cone replay: 49 suffix steps,truth_agrees
+p1_132_prefix_trim_PushCube-v1__demo_831,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_133_prefix_trim_PushCube-v1__demo_753,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_134_prefix_trim_PushCube-v1__demo_444,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_135_prefix_trim_PushCube-v1__demo_221,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_136_prefix_trim_PushCube-v1__demo_426,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_137_prefix_trim_PushCube-v1__demo_721,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_138_prefix_trim_PushCube-v1__demo_906,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_139_prefix_trim_PushCube-v1__demo_544,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_140_prefix_trim_StackCube-v1__demo_337,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_141_prefix_trim_StackCube-v1__demo_138,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_142_prefix_trim_StackCube-v1__demo_656,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_143_prefix_trim_StackCube-v1__demo_536,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_144_prefix_trim_StackCube-v1__demo_250,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_145_prefix_trim_StackCube-v1__demo_607,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_146_prefix_trim_StackCube-v1__demo_406,P1,C,causal_cone,1,PASS,cone replay: 68 suffix steps,truth_agrees
+p1_147_prefix_trim_StackCube-v1__demo_296,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_148_prefix_trim_StackCube-v1__demo_356,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_149_prefix_trim_StackCube-v1__demo_462,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_150_prefix_trim_StackCube-v1__demo_38,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_151_prefix_trim_StackCube-v1__demo_161,P1,C,causal_cone,1,PASS,cone replay: 65 suffix steps,TRUTH_DISAGREES
+p1_152_prefix_trim_StackCube-v1__demo_381,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_153_prefix_trim_StackCube-v1__demo_265,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_154_prefix_trim_StackCube-v1__demo_353,P1,D,,0,PASS,stateless replay bits,truth_agrees
+p1_155_prefix_trim_StackCube-v1__demo_290,P1,D,,1,PASS,stateless replay bits,truth_agrees
+p1_156_subset_slice_PickCube-v1__demo_312,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_157_subset_slice_PickCube-v1__demo_645,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_158_subset_slice_PickCube-v1__demo_368,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_159_subset_slice_PickCube-v1__demo_410,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_160_subset_slice_PickCube-v1__demo_8,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_161_subset_slice_PickCube-v1__demo_238,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_162_subset_slice_PickCube-v1__demo_56,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_163_subset_slice_PickCube-v1__demo_476,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_164_subset_slice_PushCube-v1__demo_661,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_165_subset_slice_PushCube-v1__demo_795,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_166_subset_slice_PushCube-v1__demo_761,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_167_subset_slice_PushCube-v1__demo_740,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_168_subset_slice_PushCube-v1__demo_586,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_169_subset_slice_PushCube-v1__demo_106,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_170_subset_slice_PushCube-v1__demo_951,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_171_subset_slice_PushCube-v1__demo_963,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_172_subset_slice_StackCube-v1__demo_337,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_173_subset_slice_StackCube-v1__demo_138,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_174_subset_slice_StackCube-v1__demo_656,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_175_subset_slice_StackCube-v1__demo_536,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_176_subset_slice_StackCube-v1__demo_250,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_177_subset_slice_StackCube-v1__demo_870,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_178_subset_slice_StackCube-v1__demo_234,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_179_subset_slice_StackCube-v1__demo_990,P1,A,no_contract_change,1,PASS,recomputed from archive,truth_agrees
+p1_180_tail_trim_PegInsertionSide-v1__demo_417,P1,B,prefix_cut,0,PASS,offline predicate over 116 archived frames,truth_agrees
+p1_181_tail_trim_PegInsertionSide-v1__demo_881,P1,B,prefix_cut,0,PASS,offline predicate over 122 archived frames,truth_agrees
+p1_182_tail_trim_PegInsertionSide-v1__demo_990,P1,C,causal_cone,0,PASS,cone replay: 19 suffix steps,truth_agrees
+p1_183_tail_trim_PegInsertionSide-v1__demo_279,P1,C,causal_cone,0,PASS,cone replay: 19 suffix steps,truth_agrees
+p1_184_tail_trim_PegInsertionSide-v1__demo_657,P1,B,prefix_cut,0,PASS,offline predicate over 126 archived frames,truth_agrees
+p1_185_tail_trim_PegInsertionSide-v1__demo_472,P1,C,causal_cone,0,PASS,cone replay: 13 suffix steps,truth_agrees
+p1_186_tail_trim_PegInsertionSide-v1__demo_315,P1,B,prefix_cut,0,PASS,offline predicate over 186 archived frames,truth_agrees
+p1_187_tail_trim_PegInsertionSide-v1__demo_278,P1,C,causal_cone,0,PASS,cone replay: 8 suffix steps,truth_agrees
+p1_188_tail_trim_PegInsertionSide-v1__demo_369,P1,B,prefix_cut,1,PASS,offline predicate over 132 archived frames,truth_agrees
+p1_189_tail_trim_PegInsertionSide-v1__demo_395,P1,B,prefix_cut,0,PASS,offline predicate over 144 archived frames,truth_agrees
+p1_190_tail_trim_PegInsertionSide-v1__demo_601,P1,C,causal_cone,0,PASS,cone replay: 18 suffix steps,truth_agrees
+p1_191_tail_trim_PegInsertionSide-v1__demo_967,P1,C,causal_cone,0,PASS,cone replay: 8 suffix steps,truth_agrees
+p1_192_tail_trim_PickCube-v1__demo_312,P1,B,prefix_cut,1,PASS,offline predicate over 87 archived frames,truth_agrees
+p1_193_tail_trim_PickCube-v1__demo_645,P1,B,prefix_cut,0,PASS,offline predicate over 62 archived frames,truth_agrees
+p1_194_tail_trim_PickCube-v1__demo_368,P1,C,causal_cone,0,PASS,cone replay: 12 suffix steps,truth_agrees
+p1_195_tail_trim_PickCube-v1__demo_410,P1,C,causal_cone,0,PASS,cone replay: 13 suffix steps,truth_agrees
+p1_196_tail_trim_PickCube-v1__demo_8,P1,B,prefix_cut,1,PASS,offline predicate over 47 archived frames,truth_agrees
+p1_197_tail_trim_PickCube-v1__demo_238,P1,B,prefix_cut,1,PASS,offline predicate over 69 archived frames,truth_agrees
+p1_198_tail_trim_PickCube-v1__demo_56,P1,B,prefix_cut,0,PASS,offline predicate over 61 archived frames,truth_agrees
+p1_199_tail_trim_PickCube-v1__demo_476,P1,C,causal_cone,0,PASS,cone replay: 15 suffix steps,truth_agrees
+p1_200_tail_trim_PickCube-v1__demo_195,P1,B,prefix_cut,1,PASS,offline predicate over 55 archived frames,truth_agrees
+p1_201_tail_trim_PickCube-v1__demo_682,P1,C,causal_cone,1,PASS,cone replay: 14 suffix steps,truth_agrees
+p1_202_tail_trim_PickCube-v1__demo_894,P1,C,causal_cone,0,PASS,cone replay: 13 suffix steps,truth_agrees
+p1_203_tail_trim_PickCube-v1__demo_386,P1,C,causal_cone,0,PASS,cone replay: 15 suffix steps,truth_agrees
+p1_204_tail_trim_PickCube-v1__demo_675,P1,B,prefix_cut,1,PASS,offline predicate over 85 archived frames,truth_agrees
+p1_205_tail_trim_PickCube-v1__demo_303,P1,B,prefix_cut,0,PASS,offline predicate over 61 archived frames,truth_agrees
+p1_206_tail_trim_PickCube-v1__demo_828,P1,C,causal_cone,0,PASS,cone replay: 15 suffix steps,truth_agrees
+p1_207_tail_trim_PickCube-v1__demo_293,P1,C,causal_cone,0,PASS,cone replay: 14 suffix steps,truth_agrees
+p1_208_tail_trim_PushCube-v1__demo_661,P1,B,prefix_cut,1,PASS,offline predicate over 66 archived frames,truth_agrees
+p1_209_tail_trim_PushCube-v1__demo_795,P1,C,causal_cone,0,PASS,cone replay: 17 suffix steps,truth_agrees
+p1_210_tail_trim_PushCube-v1__demo_761,P1,C,causal_cone,0,PASS,cone replay: 13 suffix steps,truth_agrees
+p1_211_tail_trim_PushCube-v1__demo_740,P1,C,causal_cone,0,PASS,cone replay: 15 suffix steps,truth_agrees
+p1_212_tail_trim_PushCube-v1__demo_586,P1,B,prefix_cut,1,PASS,offline predicate over 65 archived frames,truth_agrees
+p1_213_tail_trim_PushCube-v1__demo_106,P1,C,causal_cone,0,PASS,cone replay: 15 suffix steps,truth_agrees
+p1_214_tail_trim_PushCube-v1__demo_951,P1,B,prefix_cut,0,PASS,offline predicate over 61 archived frames,truth_agrees
+p1_215_tail_trim_PushCube-v1__demo_963,P1,C,causal_cone,0,PASS,cone replay: 10 suffix steps,truth_agrees
+p1_216_tail_trim_PushCube-v1__demo_831,P1,B,prefix_cut,1,PASS,offline predicate over 64 archived frames,truth_agrees
+p1_217_tail_trim_PushCube-v1__demo_753,P1,B,prefix_cut,0,PASS,offline predicate over 69 archived frames,truth_agrees
+p1_218_tail_trim_PushCube-v1__demo_444,P1,C,causal_cone,1,PASS,cone replay: 18 suffix steps,truth_agrees
+p1_219_tail_trim_PushCube-v1__demo_221,P1,C,causal_cone,0,PASS,cone replay: 7 suffix steps,truth_agrees
+p1_220_tail_trim_PushCube-v1__demo_426,P1,B,prefix_cut,1,PASS,offline predicate over 66 archived frames,truth_agrees
+p1_221_tail_trim_PushCube-v1__demo_721,P1,B,prefix_cut,1,PASS,offline predicate over 71 archived frames,truth_agrees
+p1_222_tail_trim_PushCube-v1__demo_906,P1,C,causal_cone,0,PASS,cone replay: 13 suffix steps,truth_agrees
+p1_223_tail_trim_PushCube-v1__demo_544,P1,C,causal_cone,0,PASS,cone replay: 10 suffix steps,truth_agrees
+p1_224_tail_trim_StackCube-v1__demo_337,P1,B,prefix_cut,0,PASS,offline predicate over 104 archived frames,truth_agrees
+p1_225_tail_trim_StackCube-v1__demo_138,P1,C,causal_cone,0,PASS,cone replay: 18 suffix steps,truth_agrees
+p1_226_tail_trim_StackCube-v1__demo_656,P1,B,prefix_cut,0,PASS,offline predicate over 100 archived frames,truth_agrees
+p1_227_tail_trim_StackCube-v1__demo_536,P1,C,causal_cone,0,PASS,cone replay: 8 suffix steps,truth_agrees
+p1_228_tail_trim_StackCube-v1__demo_250,P1,B,prefix_cut,1,PASS,offline predicate over 103 archived frames,truth_agrees
+p1_229_tail_trim_StackCube-v1__demo_607,P1,B,prefix_cut,0,PASS,offline predicate over 108 archived frames,truth_agrees
+p1_230_tail_trim_StackCube-v1__demo_406,P1,C,causal_cone,0,PASS,cone replay: 18 suffix steps,truth_agrees
+p1_231_tail_trim_StackCube-v1__demo_296,P1,C,causal_cone,0,PASS,cone replay: 8 suffix steps,truth_agrees
+p1_232_tail_trim_StackCube-v1__demo_356,P1,C,causal_cone,1,PASS,cone replay: 18 suffix steps,TRUTH_DISAGREES
+p1_233_tail_trim_StackCube-v1__demo_462,P1,B,prefix_cut,0,PASS,offline predicate over 105 archived frames,truth_agrees
+p1_234_tail_trim_StackCube-v1__demo_38,P1,C,causal_cone,0,PASS,cone replay: 13 suffix steps,truth_agrees
+p1_235_tail_trim_StackCube-v1__demo_137,P1,C,causal_cone,0,PASS,cone replay: 16 suffix steps,truth_agrees
+p1_236_tail_trim_StackCube-v1__demo_779,P1,B,prefix_cut,1,PASS,offline predicate over 88 archived frames,truth_agrees
+p1_237_tail_trim_StackCube-v1__demo_619,P1,C,causal_cone,0,PASS,cone replay: 19 suffix steps,truth_agrees
+p1_238_tail_trim_StackCube-v1__demo_266,P1,B,prefix_cut,0,PASS,offline predicate over 106 archived frames,truth_agrees
+p1_239_tail_trim_StackCube-v1__demo_566,P1,C,causal_cone,0,PASS,cone replay: 18 suffix steps,truth_agrees
+p4c_00_X_init_drift_3f_PickCube-v1__demo_303,CTX,D,,1,PASS,stateless replay bits,truth_agrees
+p4c_01_X_init_restore_25pct_PickCube-v1__demo_828,CTX,D,,1,PASS,stateless replay bits,truth_agrees
+p4c_02_X_init_restore_50pct_PushCube-v1__demo_795,CTX,D,,1,PASS,stateless replay bits,truth_agrees
+p4c_03_X_init_drift_3f_PushCube-v1__demo_753,CTX,D,,1,PASS,stateless replay bits,truth_agrees
+p4c_04_X_init_restore_25pct_StackCube-v1__demo_125,CTX,D,,1,PASS,stateless replay bits,truth_agrees
+p4c_05_X_init_restore_50pct_StackCube-v1__demo_266,CTX,D,,0,PASS,stateless replay bits,truth_agrees
+p4c_06_TH_control_mode_PickCube-v1__demo_293,CTX,D,,0,PASS,stateless replay bits,truth_agrees
+p4c_07_TH_declared_hz_PickCube-v1__demo_476,CTX,A,structurally_inactive,1,PASS,recomputed from archive,truth_agrees
+p4c_08_TH_control_mode_PushCube-v1__demo_221,CTX,D,,0,PASS,stateless replay bits,truth_agrees
+p4c_09_TH_declared_hz_PushCube-v1__demo_721,CTX,A,structurally_inactive,1,PASS,recomputed from archive,truth_agrees
+p4c_10_TH_control_mode_StackCube-v1__demo_137,CTX,D,,0,PASS,stateless replay bits,truth_agrees
+p4c_11_TH_declared_hz_StackCube-v1__demo_536,CTX,A,structurally_inactive,1,PASS,recomputed from archive,truth_agrees
+p4c_12_P_criterion_PickCube-v1__demo_8,CTX,B,offline_predicate,1,PASS,offline predicate over 49 archived frames,truth_agrees
+p4c_13_P_max_steps_PickCube-v1__demo_386,CTX,A,trace_inactive_horizon,1,PASS,recomputed from archive,truth_agrees
+p4c_14_P_criterion_PushCube-v1__demo_831,CTX,B,offline_predicate,1,PASS,offline predicate over 66 archived frames,truth_agrees
+p4c_15_P_max_steps_PushCube-v1__demo_906,CTX,A,trace_inactive_horizon,1,PASS,recomputed from archive,truth_agrees
+p4c_16_P_criterion_StackCube-v1__demo_607,CTX,B,offline_predicate,1,PASS,offline predicate over 115 archived frames,truth_agrees
+p4c_17_P_max_steps_StackCube-v1__demo_290,CTX,A,trace_inactive_horizon,1,PASS,recomputed from archive,truth_agrees
+p4c_ev_00_sim_freq_100_to_40_PickCube-v1__demo_675,CTX,D,,1,PASS,stateless replay bits,truth_agrees
+p4c_ev_01_solver_pos_iter_15_to_4_PickCube-v1__demo_986,CTX,D,,1,PASS,stateless replay bits,truth_agrees
+p4c_ev_02_sim_freq_100_to_40_PushCube-v1__demo_963,CTX,D,,1,PASS,stateless replay bits,truth_agrees
+p4c_ev_03_solver_pos_iter_15_to_4_PushCube-v1__demo_255,CTX,D,,1,PASS,stateless replay bits,truth_agrees
+p4c_ev_04_sim_freq_100_to_40_StackCube-v1__demo_337,CTX,D,,0,PASS,stateless replay bits,truth_agrees
+p4c_ev_05_solver_pos_iter_15_to_4_StackCube-v1__demo_678,CTX,D,,0,PASS,stateless replay bits,truth_agrees

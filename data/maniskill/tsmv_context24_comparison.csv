@@ -1,0 +1,3 @@
+policy,n_pairs,FULL_replays,FULL_steps,ICH_replays,ICH_steps,ICH_WIR_abs,ATAproj_replays,ATAproj_steps,ATAproj_WIR_abs,TSMV_replays,TSMV_steps,TSMV_WIR_abs,PlanA,PlanB,PlanC,PlanD,TSMV_agree_with_full,TSMV_agree_rate,steps_saved_vs_ICH,steps_saved_vs_ICH_pct,steps_saved_vs_FULL_pct,ICH_equals_ATAproj
+strict,24,24,2030,24,2030,0,24,2030,0,15,1271,0,6,3,0,15,24/24,1.0,759,37.39,37.39,1
+nominal,24,24,2030,24,2030,0,24,2030,0,15,1271,0,6,3,0,15,24/24,1.0,759,37.39,37.39,1

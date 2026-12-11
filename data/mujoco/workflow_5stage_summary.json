@@ -1,0 +1,67 @@
+{
+  "elapsed_s": 65.36,
+  "n_demos": 12,
+  "n_stage_updates": 60,
+  "by_stage": {
+    "S1_metadata_schema_migration": {
+      "n": 12,
+      "plan": "Plan A",
+      "full_hash_steps": 2282,
+      "action_only_steps": 0,
+      "action_only_wir": 0,
+      "ich_steps": 0,
+      "tsmv_cert_steps": 0,
+      "tsmv_cert_wir": 0
+    },
+    "S2_idle_tail_trim": {
+      "n": 12,
+      "plan": "Plan B",
+      "full_hash_steps": 1708,
+      "action_only_steps": 1708,
+      "action_only_wir": 0,
+      "ich_steps": 1708,
+      "tsmv_cert_steps": 0,
+      "tsmv_cert_wir": 0
+    },
+    "S3_predicate_update": {
+      "n": 12,
+      "plan": "Plan B",
+      "full_hash_steps": 2282,
+      "action_only_steps": 0,
+      "action_only_wir": 0,
+      "ich_steps": 2282,
+      "tsmv_cert_steps": 0,
+      "tsmv_cert_wir": 0
+    },
+    "S4_localized_window_reencode": {
+      "n": 12,
+      "plan": "Plan C",
+      "full_hash_steps": 2282,
+      "action_only_steps": 2282,
+      "action_only_wir": 0,
+      "ich_steps": 2282,
+      "tsmv_cert_steps": 1042,
+      "tsmv_cert_wir": 0
+    },
+    "S5_sim_timestep_upgrade": {
+      "n": 12,
+      "plan": "Plan D",
+      "full_hash_steps": 2282,
+      "action_only_steps": 0,
+      "action_only_wir": 10,
+      "ich_steps": 2282,
+      "tsmv_cert_steps": 2282,
+      "tsmv_cert_wir": 0
+    }
+  },
+  "totals": {
+    "full_hash_steps": 10836,
+    "action_only_steps": 3990,
+    "action_only_wir": 10,
+    "ich_steps": 8554,
+    "tsmv_cert_steps": 3324,
+    "tsmv_cert_wir": 0,
+    "tsmv_saved_vs_full_pct": 69.32,
+    "tsmv_saved_vs_ich_pct": 61.14
+  }
+}

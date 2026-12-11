@@ -1,0 +1,143 @@
+{
+  "elapsed_s": 88.66,
+  "workers": "4 (multiprocessing spawn, single-thread BLAS)",
+  "n_holdout_tasks": 6,
+  "n_holdout_demos": 12,
+  "n_holdout_checkpoints": 24,
+  "unique_l4_cert_ids": "24/24",
+  "all_24_live_env_gate_pass": "24/24",
+  "security_gate_tests_passed": "8/8",
+  "by_level_full_episode": {
+    "L1_naive_qpos_qvel": {
+      "n_checkpoints": 24,
+      "k_range": [
+        40,
+        260
+      ],
+      "suffix_range": [
+        20,
+        417
+      ],
+      "ref_success_count": "20/24",
+      "L1_state_eq_pass": "0/24",
+      "L2_cont_eq_pass": "0/24",
+      "L3_outcome_eq_pass": "10/24",
+      "outcome_flips": 14,
+      "max_robot_qpos": 1.250905350733761,
+      "max_obj_qpos": 2.1145416412099776,
+      "max_warmstart": 5118.920713773026,
+      "max_ctrl": 136.19499354103004,
+      "max_qfrc_act": 136.19499354103004,
+      "max_ctrl_internal": 740.0280835518141,
+      "all_ncon_eq": false,
+      "all_contact_geoms_eq": false,
+      "max_contact_dist": "Infinity",
+      "all_step_succ_eq": false,
+      "certified": "0/24"
+    },
+    "L3_full_physics_plus_ctrl": {
+      "n_checkpoints": 24,
+      "k_range": [
+        40,
+        260
+      ],
+      "suffix_range": [
+        20,
+        417
+      ],
+      "ref_success_count": "20/24",
+      "L1_state_eq_pass": "0/24",
+      "L2_cont_eq_pass": "0/24",
+      "L3_outcome_eq_pass": "24/24",
+      "outcome_flips": 0,
+      "max_robot_qpos": 0.008811634487390752,
+      "max_obj_qpos": 0.2503690217699774,
+      "max_warmstart": 1881.850546997795,
+      "max_ctrl": 8.75505644270904,
+      "max_qfrc_act": 8.75505644270904,
+      "max_ctrl_internal": 8.75505644270904,
+      "all_ncon_eq": false,
+      "all_contact_geoms_eq": false,
+      "max_contact_dist": "Infinity",
+      "all_step_succ_eq": false,
+      "certified": "0/24"
+    },
+    "L4_integration_plus_ctrl": {
+      "n_checkpoints": 24,
+      "k_range": [
+        40,
+        260
+      ],
+      "suffix_range": [
+        20,
+        417
+      ],
+      "ref_success_count": "20/24",
+      "L1_state_eq_pass": "24/24",
+      "L2_cont_eq_pass": "24/24",
+      "L3_outcome_eq_pass": "24/24",
+      "outcome_flips": 0,
+      "max_robot_qpos": 0.0,
+      "max_obj_qpos": 0.0,
+      "max_warmstart": 0.0,
+      "max_ctrl": 0.0,
+      "max_qfrc_act": 0.0,
+      "max_ctrl_internal": 0.0,
+      "all_ncon_eq": true,
+      "all_contact_geoms_eq": true,
+      "max_contact_dist": 0.0,
+      "all_step_succ_eq": true,
+      "certified": "24/24"
+    }
+  },
+  "security_gate_tests": [
+    {
+      "test": "1_live_env_exact_instance_valid",
+      "expected": "ALLOW_PLAN_C",
+      "actual": "ALLOW_PLAN_C",
+      "reason": "CERTIFIED_EXACT_INSTANCE_MATCH"
+    },
+    {
+      "test": "2_cross_demo_replay_attack",
+      "expected": "FAIL_CLOSED_TO_PLAN_D",
+      "actual": "FAIL_CLOSED_TO_PLAN_D",
+      "reason": "REPLAY_BLOCKED:CHECKPOINT_MISMATCH"
+    },
+    {
+      "test": "3_cross_checkpoint_replay_attack",
+      "expected": "FAIL_CLOSED_TO_PLAN_D",
+      "actual": "FAIL_CLOSED_TO_PLAN_D",
+      "reason": "REPLAY_BLOCKED:CHECKPOINT_MISMATCH"
+    },
+    {
+      "test": "4_out_of_certified_scope_k",
+      "expected": "FAIL_CLOSED_TO_PLAN_D",
+      "actual": "FAIL_CLOSED_TO_PLAN_D",
+      "reason": "OUT_OF_CERTIFIED_SCOPE:k=80>40_or_suf=289>289"
+    },
+    {
+      "test": "5_tampered_cert_verdict",
+      "expected": "FAIL_CLOSED_TO_PLAN_D",
+      "actual": "FAIL_CLOSED_TO_PLAN_D",
+      "reason": "CERT_VERDICT_CERTIFIED"
+    },
+    {
+      "test": "6_missing_certificate",
+      "expected": "FAIL_CLOSED_TO_PLAN_D",
+      "actual": "FAIL_CLOSED_TO_PLAN_D",
+      "reason": "MISSING_CERTIFICATE"
+    },
+    {
+      "test": "7_physx_rejected_cert",
+      "expected": "FAIL_CLOSED_TO_PLAN_D",
+      "actual": "FAIL_CLOSED_TO_PLAN_D",
+      "reason": "CERT_VERDICT_REJECTED"
+    },
+    {
+      "test": "8_live_env_real_dt_mutation",
+      "expected": "FAIL_CLOSED_TO_PLAN_D",
+      "actual": "FAIL_CLOSED_TO_PLAN_D",
+      "reason": "HASH_MISMATCH:S"
+    }
+  ]
+}

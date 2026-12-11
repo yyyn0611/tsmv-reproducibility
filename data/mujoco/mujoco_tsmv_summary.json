@@ -1,0 +1,71 @@
+{
+  "elapsed_s": 170.79,
+  "n_tasks": 6,
+  "n_demos": 24,
+  "n_updates": 72,
+  "probe_summary": {
+    "L1_naive_qpos_qvel": {
+      "n_tasks": 6,
+      "max_step1_dq": 0.05320567654224151,
+      "max_all_dq": 0.3257902931838401,
+      "max_all_dv": 6.371975212323547,
+      "succ_match_count": 5,
+      "certified_count": 0,
+      "mean_restore_ms": 0.08428133332927246,
+      "mean_save_ms": null,
+      "mean_ckpt_kib": null
+    },
+    "L2_full_physics": {
+      "n_tasks": 6,
+      "max_step1_dq": 0.05320567654224151,
+      "max_all_dq": 0.3257902931838401,
+      "max_all_dv": 6.371975212323547,
+      "succ_match_count": 5,
+      "certified_count": 0,
+      "mean_restore_ms": 0.12570300009429047,
+      "mean_save_ms": null,
+      "mean_ckpt_kib": null
+    },
+    "L3_full_physics_plus_ctrl": {
+      "n_tasks": 6,
+      "max_step1_dq": 4.7923430089753805e-17,
+      "max_all_dq": 1.7389881517421157e-08,
+      "max_all_dv": 1.0895393694955458e-05,
+      "succ_match_count": 6,
+      "certified_count": 0,
+      "mean_restore_ms": 0.25047983331205614,
+      "mean_save_ms": null,
+      "mean_ckpt_kib": null
+    },
+    "L4_integration_plus_ctrl": {
+      "n_tasks": 6,
+      "max_step1_dq": 0.0,
+      "max_all_dq": 0.0,
+      "max_all_dv": 0.0,
+      "succ_match_count": 6,
+      "certified_count": 6,
+      "mean_restore_ms": 0.28094916653268837,
+      "mean_save_ms": 0.06787950011736636,
+      "mean_ckpt_kib": 8.065755208333334
+    }
+  },
+  "bench_summary": {
+    "full_steps": 12090,
+    "ich_steps": 12090,
+    "tsmv_uncert_steps": 8932,
+    "tsmv_cert_steps": 6692,
+    "saved_uncert_vs_ich": 3158,
+    "saved_uncert_vs_ich_pct": 26.12,
+    "saved_cert_vs_ich": 5398,
+    "saved_cert_vs_ich_pct": 44.65,
+    "saved_cert_vs_uncert": 2240,
+    "saved_cert_vs_uncert_pct": 25.08,
+    "plan_c_count": 24,
+    "plan_c_saved_steps": 2240,
+    "plan_c_max_end_dq": 0.0,
+    "tsmv_cert_wir": 0,
+    "tsmv_cert_bits_exact": "72/72",
+    "plan_c_late_true_flips_vs_old": 4,
+    "plan_c_l1_naive_ablation_flips": 13
+  }
+}

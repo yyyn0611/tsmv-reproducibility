@@ -1,0 +1,197 @@
+{
+  "packaged_data_files_checked": 33,
+  "edit_order": {
+    "fastplus": {
+      "any": {
+        "count": 80,
+        "left_pass": 71,
+        "right_pass": 72,
+        "disagree": 7
+      },
+      "final": {
+        "count": 80,
+        "left_pass": 70,
+        "right_pass": 70,
+        "disagree": 10
+      }
+    },
+    "bsp": {
+      "any": {
+        "count": 80,
+        "left_pass": 53,
+        "right_pass": 52,
+        "disagree": 19
+      },
+      "final": {
+        "count": 80,
+        "left_pass": 49,
+        "right_pass": 48,
+        "disagree": 19
+      }
+    },
+    "amplitude_matched": {
+      "any": [
+        {
+          "count": 74,
+          "left_pass": 65,
+          "right_pass": 66,
+          "disagree": 7
+        },
+        {
+          "count": 74,
+          "left_pass": 64,
+          "right_pass": 66,
+          "disagree": 8
+        }
+      ],
+      "final": [
+        {
+          "count": 74,
+          "left_pass": 64,
+          "right_pass": 64,
+          "disagree": 10
+        },
+        {
+          "count": 74,
+          "left_pass": 62,
+          "right_pass": 64,
+          "disagree": 10
+        }
+      ]
+    },
+    "maniskill": {
+      "any": {
+        "count": 24,
+        "left_pass": 15,
+        "right_pass": 15,
+        "disagree": 6
+      },
+      "final": {
+        "count": 24,
+        "left_pass": 15,
+        "right_pass": 15,
+        "disagree": 6
+      }
+    },
+    "offline_diagnostic": {
+      "n_individual_features": 18,
+      "individual_feature_auc_range": [
+        0.4180299926049789,
+        0.6056373779223669
+      ],
+      "pooled_logistic_regression_auc": 0.3422148237519982,
+      "nondefault_phase_sensitive": 17,
+      "nondefault_phase_total": 53
+    }
+  },
+  "decoded_inputs": {
+    "cases": 264,
+    "unique_decoded_arrays": 252
+  },
+  "maniskill": {
+    "P1": {
+      "updates": 240,
+      "demos": 81,
+      "ich_steps": 14111,
+      "tsmv_steps": 11582,
+      "savings_pct": 17.9222,
+      "verdict_errors": 0,
+      "archived_failures": 22
+    },
+    "CTX": {
+      "updates": 24,
+      "demos": 24,
+      "ich_steps": 2030,
+      "tsmv_steps": 1271,
+      "savings_pct": 37.3892,
+      "verdict_errors": 0,
+      "archived_failures": 0,
+      "expired_archived_passes": 6
+    },
+    "overlap": 21,
+    "zero_step": {
+      "updates": 109,
+      "demos": 50
+    },
+    "forced_physx": {
+      "updates": 59,
+      "verdict_errors": 2,
+      "resumes_with_exact_exposed_state": 59
+    },
+    "receipts": 264
+  },
+  "mujoco": {
+    "maintenance": {
+      "ich_steps": 12090,
+      "tsmv_steps": 6692,
+      "savings_pct": 44.6485,
+      "plan3_steps_saved": 2240,
+      "paired_mean_and_ci_pct": [
+        44.3,
+        43.5,
+        45.0
+      ]
+    },
+    "workflow": {
+      "ich_steps": 8554,
+      "tsmv_steps": 3324,
+      "savings_pct": 61.141,
+      "paired_mean_and_ci_pct": [
+        60.8,
+        59.9,
+        61.6
+      ],
+      "plan3_steps_saved": 1240,
+      "s5_expired_passes": 10,
+      "s1_reused_archived_failures": [
+        {
+          "task": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+          "demo": "demo_1",
+          "steps": 101
+        },
+        {
+          "task": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it",
+          "demo": "demo_0",
+          "steps": 261
+        }
+      ]
+    },
+    "audit_cost": {
+      "reference_steps": 2675,
+      "resumed_steps": 3330,
+      "total_steps": 6005,
+      "plan3_saved_steps_across_panels": 3480
+    },
+    "holdout": {
+      "L1_naive_qpos_qvel": {
+        "matched_verdicts": 10,
+        "matched_continuation": 0,
+        "max_position_cm": 43.43708286929325,
+        "max_orientation_deg": 152.67550390491613
+      },
+      "L3_full_physics_plus_ctrl": {
+        "matched_verdicts": 24,
+        "matched_continuation": 0,
+        "max_position_cm": 2.653269848490367,
+        "max_orientation_deg": 29.200986657580238
+      },
+      "L4_integration_plus_ctrl": {
+        "matched_verdicts": 24,
+        "matched_continuation": 24,
+        "max_position_cm": 0.0,
+        "max_orientation_deg": 0.0
+      }
+    }
+  },
+  "fresh_outputs_checked": {
+    "maniskill_full": 264,
+    "maniskill_plans": 264,
+    "maniskill_consumer": 264,
+    "mujoco_tsmv_bench": 72,
+    "workflow_5stage_results": 60,
+    "holdout_3d_pos_rot": 72,
+    "holdout_full_episode_audit": 72,
+    "l3_ablation_edits": 24,
+    "gate_prototype": 7
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "core": {
+    "libero_main": {
+      "arms_any": {
+        "A": 78,
+        "B": 78,
+        "C": 70,
+        "D": 71,
+        "E": 72
+      },
+      "arms_final": {
+        "A": 74,
+        "B": 74,
+        "C": 68,
+        "D": 70,
+        "E": 70
+      },
+      "de_any_four_cells": {
+        "both_pass": 68,
+        "D_only": 3,
+        "E_only": 4,
+        "both_fail": 5
+      },
+      "ed_risk_diff_E_minus_D_pp": 1.25,
+      "ed_risk_diff_boot_95_pp": [
+        -4.11,
+        6.76
+      ]
+    },
+    "bsp_rvq": {
+      "de_any_four_cells": {
+        "both_pass": 43,
+        "D_only": 10,
+        "E_only": 9,
+        "both_fail": 18
+      },
+      "E_minus_D_pp_BSP": -1.25,
+      "E_minus_D_BSP_boot95_pp": [
+        -10.0,
+        7.79
+      ]
+    },
+    "maniskill": {
+      "D_only": 3,
+      "E_only": 3
+    }
+  }
+}

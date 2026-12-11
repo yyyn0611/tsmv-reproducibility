@@ -1,0 +1,26 @@
+[
+  {
+    "task_file": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_demo.hdf5",
+    "hdf5_sha256": "6b30906a52a5741e98ef447d27e7066d6c0be4a5f7acd7ecaf1cb7468aca4aa9"
+  },
+  {
+    "task_file": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_demo.hdf5",
+    "hdf5_sha256": "703950f48a3c49dfde61be489ade91527f16e1449b4f29a85f2e51153cef3638"
+  },
+  {
+    "task_file": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_demo.hdf5",
+    "hdf5_sha256": "ce03c7be607cdc3d55f634998eb15beee770006b053fbcd9cbfb207c8b72847a"
+  },
+  {
+    "task_file": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_demo.hdf5",
+    "hdf5_sha256": "42189d4415d4c51aaaf0708300653fccc39239cd3f2709079a713cd8d1678a8d"
+  },
+  {
+    "task_file": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_demo.hdf5",
+    "hdf5_sha256": "0c053db7317e584632549bddb963bee8a237661b4bd29f0581a245f715e8eb72"
+  },
+  {
+    "task_file": "put_the_cream_cheese_in_the_bowl_demo.hdf5",
+    "hdf5_sha256": "ee58a7d72c143a71bf1448674e70940ac7781c1d1bb10a1b0c7a5c69b26abbef"
+  }
+]
